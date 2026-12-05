@@ -17,7 +17,7 @@ Found the dataset on Kaggle
 - Handled Missing/Null Values
 - Performed preliminary analysis on the bakery dataset, getting to know my data better
 - Dropped initial columns that repeat the same data and will not be used in analysis
-- ** Next Steps ** - Performing analysis, looking at what may affect sales 
+- ** Next Steps ** - Performing analysis, looking at what may affect sales and units
 
 ## Study -
 ### AirPassangers_TimeSeries.ipynb: Time Series Model
@@ -28,4 +28,4 @@ Found the dataset on Kaggle
 ### AI For Everyone
 [https://www.deeplearning.ai/courses/ai-for-everyone?utm_source=chatgpt.com]
 - A nontechnical course on how to apply AI technologies to your business needs
-  - Currently: WEEK 2 [Building AI Projects] / 4
+  - Currently: WEEK 4 [Building AI Projects] / 4
